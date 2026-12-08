@@ -1,5 +1,6 @@
 .env
 HELP.md
+NEXT_STEPS.md
 target/
 .mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
